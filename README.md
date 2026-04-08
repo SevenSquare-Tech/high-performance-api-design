@@ -4,6 +4,7 @@ A high-performance Node.js web server powered by uWebSockets.js under
 the hood. This project is designed to provide a simple and efficient API
 for building fast HTTP and WebSocket applications.
 
+[Step-by-Step Guide to Design High-Performance APIs in NodeJS.](https://www.sevensquaretech.com/high-performance-api-design-nodejs-with-code/)
 ---
 
 🚀 Features
